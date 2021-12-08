@@ -4,4 +4,6 @@
 
 That is the stack created. You may have noticed the "Compose Up" and "Compose Down" buttons next to your stack. The "Compose Up" button creates the containers or if the containers are already created will update containers with new variables or versions. The "Compose Down" button will remove the containers but don't worry once the containers are properly configured you won't lose any data.
 
+As a note if your nginx conf uses container names like the ones in this guide for routing then entirely recreatin the contaners by composing down and then up breaks the routing. A restart of letsencrypt is needed and should bring everything back.
+
 Next Step: [[Reverse Proxy]]
