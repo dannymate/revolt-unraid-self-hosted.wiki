@@ -2,4 +2,4 @@ Navigate to your nginx proxy-conf folder. appdata>swag>nginx>proxy-confs. Create
 
 You shouldn't need to change anything.
 
-Next Steo: [[Environment Variables]]
+Next Step: [[Environment Variables]]
