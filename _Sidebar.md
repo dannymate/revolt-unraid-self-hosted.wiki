@@ -2,10 +2,10 @@
 [home]: https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Home
 
 # Initial Setup
-[Revolt Stack][revstack]\n
-[Reverse Proxy][revproxy]\n
-[Envrionment Variables][env]\n
-[Application Settings][appsettings]\n
+- [Revolt Stack][revstack]
+- [Reverse Proxy][revproxy]
+- [Envrionment Variables][env]
+- [Application Settings][appsettings]
 
 [revstack]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Creating-the-Revolt-Stack
 [revproxy]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Reverse-Proxy
@@ -13,26 +13,26 @@
 [appsettings]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Application-Settings
 
 # Advanced Setup
-[Captcha][captcha]
-[Email SMTP][email]
-[Docker Folder][dockerfolder]
+- [Captcha][captcha]
+- [Email SMTP][email]
+- [Docker Folder][dockerfolder]
 
 [captcha]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Captcha
 [email]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Email-Settings
 [dockerfolder]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Docker-Folder
 
 # Using Existing Infrastructure
-[Minio][minio]
-[MongoDB][mongodb]
-[Redis][redis]
+- [Minio][minio]
+- [MongoDB][mongodb]
+- [Redis][redis]
 
 [minio]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Minio
 [mongodb]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/MongoDB
 [redis]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Redis
 
 # Misc
-[Notes][notes]
-[To Do][todo]
+- [Notes][notes]
+- [To Do][todo]
 
 [notes]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Notes
 [todo]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/To-Do
