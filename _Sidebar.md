@@ -1,7 +1,11 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+[Home][home]
+
+# Initial Setup
+[Technical documentation][techdocs]
+[User manual][usermanual]
+
+# Advanced Setup
 
 [home]: https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Home
 [techdocs]: https://github.com/dannymate/revolt-unraid-self-hosted/wiki/
