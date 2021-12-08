@@ -5,3 +5,5 @@ Check if need websocket nginx "upgrade".
 Use seperate mongodb and redis containers. Minio.
 
 Captcha and SMTP email setup.
+
+Add Compose Up/Down straight into docker folder.
