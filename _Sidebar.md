@@ -2,10 +2,10 @@
 [home]: https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Home
 
 # Initial Setup
-[Revolt Stack][revstack]
-[Reverse Proxy][revproxy]
-[Envrionment Variables][env]
-[Application Settings][appsettings]
+[Revolt Stack][revstack]\n
+[Reverse Proxy][revproxy]\n
+[Envrionment Variables][env]\n
+[Application Settings][appsettings]\n
 
 [revstack]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Creating-the-Revolt-Stack
 [revproxy]:https://github.com/dannymate/revolt-unraid-self-hosted/wiki/Reverse-Proxy
