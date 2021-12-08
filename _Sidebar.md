@@ -1,5 +1,4 @@
-# My menu
-[Home][home]
+# [Home][home]
 
 # Initial Setup
 [Technical documentation][techdocs]
