@@ -5,8 +5,7 @@ Docker Tab > Add/Edit Folder > Add Another Button
 Config Type = Bash
 Name = Compose Up / Compose Down
 Icon = Pick Whatever
-CMD =
-
+CMD = <br />
 Compose Up Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml up"
 Compose Down Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml down"
 **The docker-compose function doesn't work so it needs the space in the middle.**
