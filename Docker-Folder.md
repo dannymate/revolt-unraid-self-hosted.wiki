@@ -6,7 +6,7 @@ Config Type = Bash
 Name = Compose Up / Compose Down
 Icon = Pick Whatever
 CMD =<\br>
-Compose Up Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml up" <\br>
+Compose Up Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml up" </br>
 Compose Down Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml down"<\br>
 **The docker-compose function doesn't work so it needs the space in the middle.**
 
