@@ -1,11 +1,12 @@
 You can add bash commands to Docker Folders so they show up on the folder context menu in the Docker tab. 
 
-Add/Edit Folder > Add Another Button
+Docker Tab > Add/Edit Folder > Add Another Button
 
 Config Type = Bash
 Name = Compose Up / Compose Down
 Icon = Pick Whatever
 CMD =
+
 Compose Up Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml up"
 Compose Down Command: "docker compose -f /boot/config/plugins/compose.manager/projects/<stackname>/compose.yml down"
 **The docker-compose function doesn't work so it needs the space in the middle.**
