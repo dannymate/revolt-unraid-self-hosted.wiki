@@ -1,4 +1,4 @@
-You can add bash commands to [Docker Folders](https://github.com/GuildDarts/unraid-plugin-docker.folder) (can be found in the community app sotre.) so they show up on the folder context menu in the Docker tab. 
+You can add bash commands to [Docker Folders](https://github.com/GuildDarts/unraid-plugin-docker.folder) (can be found in the community app store) so they show up on the folder context menu in the Docker tab. 
 
 Docker Tab > Add/Edit Folder > Add Another Button
 
